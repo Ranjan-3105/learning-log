@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7F7FB,100:E8ECF7&height=140&section=header&text=Learning%20Log&fontSize=32&fontColor=1F2937&animation=fadeIn" width="100%"/>
 
-<sub><a href="https://github.com/Ranjan-3105/Ranjan-3105">← back to profile</a></sub>
+<sub><a href="https://github.com/Ranjan-3105">← back to profile</a></sub>
 
 </div>
 

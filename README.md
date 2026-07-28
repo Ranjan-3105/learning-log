@@ -6,20 +6,95 @@
 
 </div>
 
-What I'm currently studying, courses I've completed, and notes I keep coming back to.
+<br>
 
-## 📖 Currently learning
-- [ ] Add what you're working through right now — e.g. system design, a new framework, an algorithms topic
+> Building things has always been my favorite way to learn. Every project pushed me toward the next technology, and every bug taught me something no course ever could.
 
-## ✅ Completed courses & certifications
+---
+
+# Timeline
+
+| | **│** | |
+|:---:|:---:|:---:|
+| **2023**<br>Started programming with **HTML, CSS & JavaScript**.<br>Learned the fundamentals of the web and built small UI projects. | ● | |
+| | **│** | |
+| | ● | **React**<br>Discovered component-based development, Hooks, state management and API integration. |
+| | **│** | |
+| **Next.js**<br>Moved into full-stack development with App Router, Server Components and modern React architecture. | ● | |
+| | **│** | |
+| | ● | **Backend Development**<br>Node.js, Express, REST APIs, Authentication, JWT and middleware. |
+| | **│** | |
+| **Databases**<br>MongoDB → PostgreSQL → Prisma ORM.<br>Learned relational modelling, migrations and production-ready database design. | ● | |
+| | **│** | |
+| | ● | **Real-time Applications**<br>Built collaborative apps using WebSockets and scalable backend architecture. |
+| | **│** | |
+| **Production Projects**<br>Developed real-world applications including e-commerce platforms, collaborative whiteboards and large-scale college event websites serving thousands of users. | ● | |
+| | **│** | |
+| | ● | **Docker & Deployment**<br>Containerization, PostgreSQL with Docker Compose and deployment workflows. |
+| | **│** | |
+| **Java & Spring Boot** *(Current)*<br>Learning enterprise backend development, Spring Security, JWT authentication, JPA/Hibernate and scalable REST APIs. | ● | |
+| | **│** | |
+| | ● | **Currently Exploring**<br>System Design • Microservices • Redis • Kafka • DevOps • AWS • AI & LLM Engineering |
+
+---
+
+# 📖 Currently Learning
+
+- Spring Boot & Spring Security
+- JWT Authentication & Authorization
+- System Design
+- Docker & DevOps
+- AWS Fundamentals
+- Redis & Kafka
+- AI Engineering & Local LLMs
+- Advanced Backend Architecture
+
+---
+
+# ✅ Completed Courses & Certifications
+
 - **Mastering the Coding Interview: Data Structures and Algorithms** — Udemy
 - **AWS Solutions Architecture Job Simulation** — Forage
 
-## 🗒️ Notes
-Drop topic write-ups here as markdown files (e.g. `notes/system-design.md`,
-`notes/dsa-patterns.md`) and link them below as you add them:
-- _(add your first note here)_
+---
+
+# 🚀 Learning Philosophy
+
+```
+Learn
+   ↓
+Build
+   ↓
+Break
+   ↓
+Debug
+   ↓
+Improve
+   ↓
+Repeat
+```
+
+---
+
+# 🗒️ Notes
+
+A collection of concepts I revisit frequently while building projects.
+
+| Topic | Status |
+|-------|--------|
+| [System Design](https://youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX&si=RMthumf3NvWU_fFD) | 🚧 |
+| [DSA Patterns](https://github.com/Ranjan-3105/CP-Java) | 🚧 |
+| [Spring Boot](https://github.com/Ranjan-3105/EventFlow) | 🚧 |
+| Docker | 🚧 |
+| Redis | 🚧 |
+| Kafka | 🚧 |
+| [PostgreSQL](https://github.com/Ranjan-3105/DoodleHub-) | 🚧 |
+| AI / LLM Notes | 🚧 |
+
+---
 
 <div align="center">
-<i>Small, steady, compounding.</i>
+
+*"Small, steady, compounding."*
+
 </div>
